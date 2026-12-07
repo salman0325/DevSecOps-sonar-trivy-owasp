@@ -1,29 +1,4 @@
 
-The project will include:
-
-- Git and GitHub setup.
-- `.env` and database password protection.
-- `.gitignore`.
-- Native Git pre-commit hooks.
-- Pre-commit framework.
-- Gitleaks secret detection.
-- Scanning existing Git history.
-- GitHub Actions automated repository scanning.
-- GitHub branch protection.
-- CODEOWNERS configuration.
-- Code Owner reviews from two people.
-- Mandatory two approvals before merging.
-- GitHub collaborators and RBAC.
-- Go project structure and `go.mod`.
-- Test files, including a deliberately fake secret for testing Gitleaks.
-- Complete practical implementation and verification.
-
-I'll use placeholders for GitHub usernames and fake credentials so you can safely practise without exposing real secrets.
-
-Below is the complete README content. Save it as `README.md` in your GitHub repository.
-
-Complete DevSecOps GitHub Security Project – README.md
-
 # DevSecOps Practical Project – Git & GitHub Security
 
 A complete hands-on DevSecOps implementation using Git, GitHub, Gitleaks, Pre-Commit Hooks, GitHub Actions, Branch Protection, CODEOWNERS, RBAC, and Go.
